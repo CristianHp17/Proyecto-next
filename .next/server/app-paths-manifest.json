@@ -1,0 +1,5 @@
+{
+  "/registro/page": "app/registro/page.js",
+  "/page": "app/page.js",
+  "/eliminar-cuenta/page": "app/eliminar-cuenta/page.js"
+}
